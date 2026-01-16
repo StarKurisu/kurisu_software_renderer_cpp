@@ -1,0 +1,10 @@
+#include <SDL2/SDL.h>
+#pragma once
+
+int WIN_X = SDL_WINDOWPOS_CENTERED;
+int WIN_Y = SDL_WINDOWPOS_CENTERED;
+int WIN_W = 1920;
+int WIN_H = 1080;
+
+#define DEF_FPS 60
+#define DEF_FRAME_TARGET_TIME (1000.0/DEF_FPS)
